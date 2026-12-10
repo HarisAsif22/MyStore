@@ -1,0 +1,42 @@
+/* Keep element sizes predictable. */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Main website colours and font. */
+body {
+  margin: 0;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #29251d;
+  background: #f8f6f0;
+}
+
+/* Use the same font inside form elements. */
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Give headings a cleaner look. */
+h1,
+h2,
+h3 {
+  font-family: Manrope, "Segoe UI", Arial, sans-serif;
+  letter-spacing: -0.035em;
+}
+
+/* Show a mustard outline when using the keyboard. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #80621b;
+  outline-offset: 3px;
+}

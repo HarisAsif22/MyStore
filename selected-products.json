@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "name": "Plain Black T-Shirt",
+    "category": "Clothing",
+    "price": 25,
+    "image_variable": "imgPlainBlackTshirt"
+  },
+  {
+    "id": 2,
+    "name": "Plain White T-Shirt",
+    "category": "Clothing",
+    "price": 25,
+    "image_variable": "imgPlainWhiteTshirt"
+  },
+  {
+    "id": 3,
+    "name": "Navy Blue T-Shirt",
+    "category": "Clothing",
+    "price": 28,
+    "image_variable": "imgNavyBlueTshirt"
+  },
+  {
+    "id": 4,
+    "name": "Dark Green T-Shirt",
+    "category": "Clothing",
+    "price": 28,
+    "image_variable": "imgDarkGreenTshirt"
+  },
+  {
+    "id": 5,
+    "name": "Cream T-Shirt",
+    "category": "Clothing",
+    "price": 28,
+    "image_variable": "imgCreamTshirt"
+  },
+  {
+    "id": 6,
+    "name": "Black Polo Shirt",
+    "category": "Clothing",
+    "price": 32,
+    "image_variable": "imgBlackPolo"
+  },
+  {
+    "id": 7,
+    "name": "White Polo Shirt",
+    "category": "Clothing",
+    "price": 32,
+    "image_variable": "imgWhitePolo"
+  },
+  {
+    "id": 8,
+    "name": "Light Blue Short-Sleeve Shirt",
+    "category": "Clothing",
+    "price": 36,
+    "image_variable": "imgLightBlueShortSleeveShirt"
+  },
+  {
+    "id": 9,
+    "name": "Light Blue Long-Sleeve Shirt",
+    "category": "Clothing",
+    "price": 38,
+    "image_variable": "imgLightBlueLongSleeveShirt"
+  },
+  {
+    "id": 10,
+    "name": "Black Dotted Shirt",
+    "category": "Clothing",
+    "price": 40,
+    "image_variable": "imgBlackDottedShirt"
+  },
+  {
+    "id": 11,
+    "name": "Tan & Black Checked Shirt",
+    "category": "Clothing",
+    "price": 42,
+    "image_variable": "imgBlueCheckedShirt"
+  },
+  {
+    "id": 12,
+    "name": "Plain White Shirt",
+    "category": "Clothing",
+    "price": 38,
+    "image_variable": "imgPlainWhiteShirt"
+  },
+  {
+    "id": 13,
+    "name": "Beige Chinos",
+    "category": "Clothing",
+    "price": 45,
+    "image_variable": "imgBeigeChinos"
+  },
+  {
+    "id": 14,
+    "name": "Grey Dress Pants",
+    "category": "Clothing",
+    "price": 48,
+    "image_variable": "imgGreyTrousers"
+  },
+  {
+    "id": 15,
+    "name": "Black Trousers",
+    "category": "Clothing",
+    "price": 48,
+    "image_variable": "imgBlackTrousers"
+  },
+  {
+    "id": 16,
+    "name": "Blue Jeans",
+    "category": "Clothing",
+    "price": 50,
+    "image_variable": "imgBlueJeans"
+  },
+  {
+    "id": 17,
+    "name": "Black Jeans",
+    "category": "Clothing",
+    "price": 52,
+    "image_variable": "imgBlackJeans"
+  },
+  {
+    "id": 18,
+    "name": "Cream Shorts",
+    "category": "Clothing",
+    "price": 30,
+    "image_variable": "imgCreamShorts"
+  },
+  {
+    "id": 19,
+    "name": "Black Hoodie",
+    "category": "Clothing",
+    "price": 55,
+    "image_variable": "imgBlackHoodie"
+  },
+  {
+    "id": 20,
+    "name": "Grey Hoodie",
+    "category": "Clothing",
+    "price": 55,
+    "image_variable": "imgGreyHoodie"
+  },
+  {
+    "id": 21,
+    "name": "Beige Hoodie",
+    "category": "Clothing",
+    "price": 55,
+    "image_variable": "imgBeigeHoodie"
+  },
+  {
+    "id": 22,
+    "name": "Olive Field Jacket",
+    "category": "Clothing",
+    "price": 68,
+    "image_variable": "imgOliveJacket"
+  },
+  {
+    "id": 23,
+    "name": "Black Denim Jacket",
+    "category": "Clothing",
+    "price": 70,
+    "image_variable": "imgBlackDenimJacket"
+  },
+  {
+    "id": 24,
+    "name": "White Sneakers",
+    "category": "Shoes",
+    "price": 65,
+    "image_variable": "imgWhiteSneakers"
+  },
+  {
+    "id": 25,
+    "name": "Black & White Running Shoes",
+    "category": "Shoes",
+    "price": 60,
+    "image_variable": "imgBlackRunningShoes"
+  },
+  {
+    "id": 26,
+    "name": "Brown Leather Dress Shoes",
+    "category": "Shoes",
+    "price": 78,
+    "image_variable": "imgBrownLeatherShoes"
+  },
+  {
+    "id": 27,
+    "name": "Black Loafers",
+    "category": "Shoes",
+    "price": 72,
+    "image_variable": "imgBlackLoafers"
+  },
+  {
+    "id": 28,
+    "name": "Brown Casual Loafers",
+    "category": "Shoes",
+    "price": 70,
+    "image_variable": "imgBrownLoafers"
+  },
+  {
+    "id": 29,
+    "name": "Black Leather Boots",
+    "category": "Shoes",
+    "price": 85,
+    "image_variable": "imgBlackLeatherBoots"
+  },
+  {
+    "id": 30,
+    "name": "Black & Gold Watch",
+    "category": "Watches",
+    "price": 95,
+    "image_variable": "imgBlackGoldWatch"
+  },
+  {
+    "id": 31,
+    "name": "Silver Stainless-Steel Chronograph Watch",
+    "category": "Watches",
+    "price": 140,
+    "image_variable": "imgSilverBlackChronograph"
+  },
+  {
+    "id": 32,
+    "name": "Silver Chronograph Watch",
+    "category": "Watches",
+    "price": 125,
+    "image_variable": "imgSilverChronographWatch"
+  },
+  {
+    "id": 33,
+    "name": "Black Minimal Watch",
+    "category": "Watches",
+    "price": 90,
+    "image_variable": "imgBlackMinimalWatch"
+  },
+  {
+    "id": 34,
+    "name": "Black Chronograph Watch",
+    "category": "Watches",
+    "price": 120,
+    "image_variable": "imgBlackChronographWatch"
+  },
+  {
+    "id": 35,
+    "name": "Black Leather-Strap Chronograph Watch",
+    "category": "Watches",
+    "price": 130,
+    "image_variable": "imgBlackLeatherChronograph"
+  },
+  {
+    "id": 36,
+    "name": "Brown Leather-Strap Watch",
+    "category": "Watches",
+    "price": 85,
+    "image_variable": "imgBrownLeatherWatch"
+  },
+  {
+    "id": 37,
+    "name": "Silver Seiko Watch",
+    "category": "Watches",
+    "price": 110,
+    "image_variable": "imgSilverSeikoWatch"
+  },
+  {
+    "id": 38,
+    "name": "Black Leather Wallet",
+    "category": "Accessories",
+    "price": 35,
+    "image_variable": "imgBlackWallet"
+  },
+  {
+    "id": 39,
+    "name": "Brown Leather Wallet",
+    "category": "Accessories",
+    "price": 38,
+    "image_variable": "imgBrownWallet"
+  },
+  {
+    "id": 40,
+    "name": "Black Leather Belt",
+    "category": "Accessories",
+    "price": 30,
+    "image_variable": "imgBlackBelt"
+  },
+  {
+    "id": 41,
+    "name": "Brown Leather Belt",
+    "category": "Accessories",
+    "price": 30,
+    "image_variable": "imgBrownBelt"
+  },
+  {
+    "id": 42,
+    "name": "Silver Cuban Chain",
+    "category": "Accessories",
+    "price": 45,
+    "image_variable": "imgSilverChain"
+  },
+  {
+    "id": 43,
+    "name": "Black Chain Necklace",
+    "category": "Accessories",
+    "price": 40,
+    "image_variable": "imgBlackChain"
+  },
+  {
+    "id": 44,
+    "name": "Black Round Sunglasses",
+    "category": "Accessories",
+    "price": 28,
+    "image_variable": "imgBlackSunglasses"
+  },
+  {
+    "id": 45,
+    "name": "Brown Tortoise Sunglasses",
+    "category": "Accessories",
+    "price": 30,
+    "image_variable": "imgBrownSunglasses"
+  }
+]
